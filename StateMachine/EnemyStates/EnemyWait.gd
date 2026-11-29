@@ -19,4 +19,5 @@ func exit() -> void:
 		timer.timeout.disconnect(end_wait)
 
 func end_wait() -> void:
+	look_at_player()
 	finished.emit(next_state.name)

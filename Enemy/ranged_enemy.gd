@@ -8,4 +8,4 @@ func _on_weapon_slot_ranged_attack() -> void:
 	var projectile = ENEMY_PROJECTILE.instantiate()
 	add_child(projectile)
 	projectile.global_position = attack_bone.global_position
-	projectile.global_rotation.y = global_rotation.y
+	projectile.global_rotation.y = mesh_mount.global_rotation.y

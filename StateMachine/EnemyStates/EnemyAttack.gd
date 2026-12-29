@@ -1,7 +1,7 @@
 extends EnemyState
 
 @export var attack_name: String 
-@export var next_state: EnemyState
+@export var next_state: Array[EnemyState]
 
 func physics_update(_delta: float) -> void:
 	enemy.velocity = Vector3.ZERO
@@ -16,4 +16,4 @@ func exit() -> void:
 		enemy.animation_tree.animation_finished.disconnect(end_attack)
 
 func end_attack(_animation_name: String) -> void:
-	finished.emit(next_state.name)
+	finished.emit(next_state.pick_random().name)

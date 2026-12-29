@@ -109,17 +109,9 @@ data = PackedVector3Array(0, 1.4901161e-07, 0, 1.95, 1.4901161e-07, 1.95, 1.95, 
 [resource]
 item/0/name = "Primitive_Floor_A"
 item/0/mesh = SubResource("ArrayMesh_8ttux")
-item/0/mesh_transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)
-item/0/mesh_cast_shadow = 1
 item/0/shapes = [SubResource("ConcavePolygonShape3D_fn1mt"), Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)]
-item/0/navigation_mesh_transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)
-item/0/navigation_layers = 1
 item/0/preview = SubResource("ImageTexture_ujyq5")
 item/1/name = "Primitive_Floor_B"
 item/1/mesh = SubResource("ArrayMesh_l3rkj")
-item/1/mesh_transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)
-item/1/mesh_cast_shadow = 1
 item/1/shapes = [SubResource("ConcavePolygonShape3D_aqd8h"), Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)]
-item/1/navigation_mesh_transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)
-item/1/navigation_layers = 1
 item/1/preview = SubResource("ImageTexture_id4bg")

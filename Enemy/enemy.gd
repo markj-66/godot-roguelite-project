@@ -26,3 +26,6 @@ func _on_health_component_health_changed(value: Variant) -> void:
 func _on_health_component_defeat() -> void:
 	state_machine.state.finished.emit(defeat_state.name)
 	collision_shape_3d.set_deferred("disabled", true)
+
+func distance_to_player() -> float:
+	return global_position.distance_to(player.global_position)

@@ -7,7 +7,7 @@ signal finished
 var all_enemies: Array[Enemy] = []
 
 func _ready() -> void:
-	for enemy in 3:
+	for enemy in GlobalVars.get_enemy_count():
 		var new_enemy = RANGED_ENEMY.instantiate() as Enemy
 		all_enemies.append(new_enemy)
 		

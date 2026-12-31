@@ -19,6 +19,10 @@ config/icon="uid://cai13gaviuuvu"
 
 buses/default_bus_layout="uid://c2ywkcmpfnaml"
 
+[autoload]
+
+GlobalVars="*uid://ddeny5llyknu8"
+
 [display]
 
 window/size/mode=3

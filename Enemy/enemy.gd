@@ -1,6 +1,8 @@
 extends CharacterBody3D
 class_name Enemy
 
+signal defeated
+
 @export var base_speed := 3.5
 @export var stun_state: EnemyState
 @export var defeat_state: EnemyState
@@ -13,7 +15,6 @@ class_name Enemy
 @onready var navigation_agent_3d: NavigationAgent3D = $NavigationAgent3D
 
 func _ready() -> void:
-	await get_tree().create_timer(1.0).timeout
 	global_position = NavigationServer3D.map_get_random_point(
 		get_world_3d().navigation_map,
 		1,
@@ -26,6 +27,7 @@ func _on_health_component_health_changed(value: Variant) -> void:
 func _on_health_component_defeat() -> void:
 	state_machine.state.finished.emit(defeat_state.name)
 	collision_shape_3d.set_deferred("disabled", true)
+	defeated.emit()
 
 func distance_to_player() -> float:
 	return global_position.distance_to(player.global_position)

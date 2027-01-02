@@ -16,4 +16,4 @@ func _on_area_3d_body_entered(body: Node3D) -> void:
 	if body is Player:
 		locked = true
 		GlobalVars.finish_level()
-		get_tree().change_scene_to_file("res://Levels/LevelTemplate.tscn")
+		SceneTransition.load_scene_path("res://Levels/LevelTemplate.tscn")

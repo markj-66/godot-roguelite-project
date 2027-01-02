@@ -1,5 +1,6 @@
 [gd_scene format=3 uid="uid://dyj3auoai18wd"]
 
+[ext_resource type="Script" uid="uid://cwrske7g8c61" path="res://Levels/level_template.gd" id="1_g8k58"]
 [ext_resource type="Script" uid="uid://wn6bltgwnssn" path="res://Levels/wave_objective.gd" id="1_vjhoh"]
 [ext_resource type="PackedScene" uid="uid://dveet4y3bg7gi" path="res://Player/player.tscn" id="2_ersrp"]
 [ext_resource type="Script" uid="uid://30na7or3infw" path="res://Levels/world_boundary.gd" id="5_kv2lc"]
@@ -43,6 +44,7 @@ proximity_fade_enabled = true
 [sub_resource type="WorldBoundaryShape3D" id="WorldBoundaryShape3D_uk0tf"]
 
 [node name="Level" type="Node3D" unique_id=1079320019]
+script = ExtResource("1_g8k58")
 
 [node name="DirectionalLight3D" type="DirectionalLight3D" parent="." unique_id=1391866235]
 transform = Transform3D(0.7826083, 0.5391134, -0.3112572, 0, 0.49999997, 0.86602545, 0.6225145, -0.6777587, 0.3913041, 0, 0, 0)

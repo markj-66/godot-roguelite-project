@@ -22,6 +22,7 @@ buses/default_bus_layout="uid://c2ywkcmpfnaml"
 [autoload]
 
 GlobalVars="*uid://ddeny5llyknu8"
+SceneTransition="*uid://c6yffj0kgysjy"
 
 [display]
 
